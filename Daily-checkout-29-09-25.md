@@ -6,6 +6,6 @@ wanneer zou je welke gebruiken?
 ### Wat is de default layout mode van elk element?
 De standaard van elk element is block of inline.
 
-Schrijf op welke modes je per onderdeel nodig hebt voor het ontwerp van de opdrachtgever.
+### Schrijf op welke modes je per onderdeel nodig hebt voor het ontwerp van de opdrachtgever.
 CSS --> Grid
 

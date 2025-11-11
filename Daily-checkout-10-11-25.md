@@ -13,3 +13,5 @@ https://studiodumbar.com/
 
 ### Afspraken gemaakt en gedocumenteerd in Team Canva - figma
 https://www.figma.com/design/m6gDxMDBp69qJU5f0vGRHF/Teamcanvas?node-id=0-1&p=f&t=duUnaJGGJgy3DduO-0
+
+<img width="450" height="310" alt="image" src="https://github.com/user-attachments/assets/bfe3c257-f9f0-4276-ac3d-b16c2cded9b2" />

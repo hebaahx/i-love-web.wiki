@@ -5,4 +5,4 @@
 ## Interessante bronnen
 https://www.geeksforgeeks.org/css/css-cheat-sheet-a-basic-guide-to-css/
 
-## Ik wil me verder verdiepen in het correct nesten en gebruik maken van de stylesheet.
+### Ik wil me verder verdiepen in het correct nesten en gebruik maken van de stylesheet.

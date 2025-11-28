@@ -1,17 +1,29 @@
 Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.
+* commits: https://github.com/hebaahx/look-and-feel-corporate-identity/commits/main/
+* issues: https://github.com/hebaahx/look-and-feel-corporate-identity/issues
+* &#129299;
+
  
 Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
+* https://github.com/hebaahx/look-and-feel-corporate-identity/blob/main/index.html
+* &#129299;
  
 Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
+* https://github.com/hebaahx/look-and-feel-corporate-identity/issues/22
+
  
 Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren.
+* https://github.com/hebaahx/look-and-feel-corporate-identity/blob/main/index.css - hier gebruik ik verschillende lay-outs
  
 Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
- 
+* https://github.com/hebaahx/look-and-feel-corporate-identity/issues/12 en tab test bijvoorbeeld.
+
 Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
- 
+ * https://github.com/hebaahx/look-and-feel-corporate-identity/issues/22
+
 Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
- 
+ * https://github.com/hebaahx/look-and-feel-corporate-identity/blob/c87cad15b5c32dfcd98e0f37a8f235ae0bc8d68a/index.css#L38-L69 nesting + mediaquery
+
 Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
  
 Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.

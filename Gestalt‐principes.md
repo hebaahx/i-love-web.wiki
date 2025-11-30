@@ -24,7 +24,7 @@
 
 
 ### Bronnen
-https://lawsofux.com/law-of-common-region/
-https://lawsofux.com/law-of-proximity/
-https://lawsofux.com/law-of-similarity/
+* https://lawsofux.com/law-of-common-region/
+* https://lawsofux.com/law-of-proximity/
+* https://lawsofux.com/law-of-similarity/
 

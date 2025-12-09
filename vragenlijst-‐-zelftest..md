@@ -59,14 +59,20 @@ Ik weet wat Custom Properties in CSS zijn, waarom ze zo heten, hoe je ze gebruik
 * 🍗 voor eerste helft en &#129299 voor tweede helft;
 
 Ik weet de basis van programmeren, zoals variabelen, functies, loops en data types, en ik weet wat het verschil is tussen een imperatieve taal en een declaratieve taal.
+* &#x1F610;
 
  
 Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet.
+* &#x1F610;
  
 Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken.
+* &#x1F610;
  
 Ik weet wat een gebruikerstest is, hoe je deze voorbereidt, en hoe je met een user story, testplan, scenario en observeren tot bruikbare testresultaten komt.
+* &#x1F610;
  
 Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website.
+* &#128519;
  
 Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is.
+* &#x1F610;

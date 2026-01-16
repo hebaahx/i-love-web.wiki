@@ -12,4 +12,9 @@ Design thinking workshops
 unive zakelijke app
 utilitarian
 
+managing uncertainty and complexity
+- waar je start tot goal.
+
+productverantwoordelijkheid: iemand na jou moet iets hebben aan je code, het moet nuttig zijn en begrijpelijk.
+
 

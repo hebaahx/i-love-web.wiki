@@ -11,3 +11,6 @@ Je kunt meerdere op meerdere dingen tegelijk filteren.
 
 Als er te veel informatie is waarop je hebt gefilterd dan kan je het beste pages toevogen. dan kan je als gebruiker zien wat op welke page is, en hoef je niet eeen voor een scrollen.
 
+API
+* data geven die nodig is, dus niet alles tegelijk laten zien. bijv voor partners
+
